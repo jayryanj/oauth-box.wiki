@@ -3,5 +3,3 @@ OAuth (short for "Open Authorization") is a standard or framework for authorizat
 
 # What does OAuth look like? 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed rhoncusmaximusnibh
-
-## Flow diagram
